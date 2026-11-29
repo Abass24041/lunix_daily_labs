@@ -1,0 +1,5 @@
+# Distribution ecosystem — lab result
+
+FAMILY: debian
+PACKAGE_MANAGER: apt
+INSTALL_CMD: apt install <package>
